@@ -40,12 +40,13 @@ ls -al
 ## GitHub
 ```
 git user  
-git config --global user.name "claude.marksteiner@gmx.net"
+git config --global user.name "stonebug-com"
+git config --global user.email claude.marksteiner@gmx.net
 git clone https://bitbucket.org/stonebug/flexlayoutteams-demo.git
 git pull
+git status
 git add --all
 git commit -a -m "initial upload"
-git status
 git push
 ```
 
