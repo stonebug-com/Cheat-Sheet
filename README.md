@@ -18,6 +18,7 @@ Cheat Sheet for Ubuntu, Bash, GitHub, Docker and more...
 ## Ubuntu
 ```
 ps -Al f
+df -h
 tar -cf archive.tar foo bar
 tar -xf archive.tar
 
