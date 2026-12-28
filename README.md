@@ -67,6 +67,8 @@ sudo docker stats
 sudo docker top myApp
 sudo docker port myApp
 sudo docker inspect myApp
+sudo docker rm myApp
+sudo docker rmi myImage
 sudo docker exec -it myApp bash
 sudo docker run -d -it -p 8081:80 --network=myNetwork -v /home/ubuntu/myApp/config/myApp.conf:/myApp/myApp.conf -e "MY_VARE=myVar" --restart unless-stopped --name myApp myApp-image
 
