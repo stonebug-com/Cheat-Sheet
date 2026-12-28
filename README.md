@@ -18,10 +18,14 @@ Cheat Sheet for Ubuntu, Bash, GitHub, Docker and more...
 ## Ubuntu
 ```
 ps -Al f
+tar -cf archive.tar foo bar
+tar -xf archive.tar
+
 sudo apt update
 sudo apt upgrade
 sudo ln -sf /usr/share/zoneinfo/Europe/Zurich /etc/localtime
 sudo dpkg-reconfigure -fnoninteractive tzdata
+
 for f in backup-*; do mv -- "$f" "my-${f%.backup.tar}"; done
 rsync export myApp.zip ubuntu@192.168.0.1:/home/ubuntu/myApp.zip
 
@@ -35,6 +39,7 @@ usermod -aG myGroup myApp
 ## Bash
 ```
 ls -al
+alias ll="ls -al"
 ```
 
 ## GitHub
